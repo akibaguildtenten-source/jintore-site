@@ -286,13 +286,18 @@
   ],
   "announcements": [
     {
-      "title": "【Kindle新刊発売】",
+      "title": "瞑想をカラダから考える：呼吸より先に、重力を聴け　靭トレ的瞑想論",
       "tag": "新刊書籍",
       "status": "published",
       "id": "kindle-meditation-gravity",
       "body": "瞑想というと、まず呼吸を整えることを思い浮かべるかもしれません。\nこの本では、呼吸を操作する前に、カラダにかかる重さや、そこに生まれる感覚を見つめます。\n「呼吸より先に、重力を聴け」\nいつもの瞑想を、カラダの側から考えてみませんか。\n\n『瞑想をカラダから考える\n呼吸より先に、重力を聴け\n靭トレ的瞑想論』\n靭トレ協会主宰・加藤久弦",
       "url": "https://amzn.asia/d/06XcD2m7",
-      "urlLabel": "Amazonで見る"
+      "urlLabel": "Amazonで見る",
+      "date": "2026.12.3",
+      "images": [
+        "/images/kindle-meditation-gravity.jpeg"
+      ],
+      "important": false
     },
     {
       "important": false,
