@@ -76,6 +76,19 @@
   "newsMoreUrl": "/archive",
   "books": [
     {
+      "title": "瞑想をカラダから考える",
+      "tag": "Kindle",
+      "desc": "呼吸より先に、重力を聴け\n靭トレ的瞑想論\n\n靭トレ協会主宰・加藤久弦\n\nこの本では、呼吸を操作する前に、カラダにかかる重さや、そこに生まれる感覚を見つめます。",
+      "img": "/images/kindle-meditation-gravity.jpeg",
+      "links": [
+        {
+          "label": "Amazonで見る",
+          "url": "https://amzn.asia/d/06XcD2m7",
+          "alt": false
+        }
+      ]
+    },
+    {
       "title": "神體道｜受けていかす: カラダ・言葉・人生から学ぶ「受け身十段」 ",
       "tag": "Kindle",
       "price": "¥1,280",
@@ -272,6 +285,15 @@
     }
   ],
   "announcements": [
+    {
+      "title": "【Kindle新刊発売】",
+      "tag": "新刊書籍",
+      "status": "published",
+      "id": "kindle-meditation-gravity",
+      "body": "瞑想というと、まず呼吸を整えることを思い浮かべるかもしれません。\nこの本では、呼吸を操作する前に、カラダにかかる重さや、そこに生まれる感覚を見つめます。\n「呼吸より先に、重力を聴け」\nいつもの瞑想を、カラダの側から考えてみませんか。\n\n『瞑想をカラダから考える\n呼吸より先に、重力を聴け\n靭トレ的瞑想論』\n靭トレ協会主宰・加藤久弦",
+      "url": "https://amzn.asia/d/06XcD2m7",
+      "urlLabel": "Amazonで見る"
+    },
     {
       "important": false,
       "body": "『神體道｜受けていかす: カラダ・言葉・人生から学ぶ「受け身十段」』がKindleで発売開始！\n\n​身体の動きだけでなく、言葉や日々の出来事を「受けていかす」ための極意がここに。\n\n靱トレ協会主宰・加藤師範の限定動画入りです。",
